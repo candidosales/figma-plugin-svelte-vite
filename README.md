@@ -23,7 +23,7 @@ A boilerplate for creating Figma plugins using Svelte, Tailwind CSS (v4), Vite 7
 Run the development server which watches both your Plugin code (`src/code.ts`) and UI code (`src/App.svelte`):
 
 ```bash
-npm run dev
+bun run dev
 # or
 bun run dev
 ```
@@ -36,7 +36,7 @@ bun run dev
 To build the plugin for production:
 
 ```bash
-npm run build
+bun run build
 ```
 
 This generates the minimized and optimized files in the `dist` folder, ready for publishing.
